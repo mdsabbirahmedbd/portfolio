@@ -141,7 +141,7 @@ export default function Hero() {
 
       {/* Name */}
       <div className="overflow-clip mb-4" ref={nameRef}>
-        <h1 className="font-syne font-extrabold text-5xl sm:text-6xl md:text-7xl lg:text-6xl text-text leading-none">
+        <h1 className="font-syne font-extrabold text-2xl sm:text-6xl md:text-7xl lg:text-6xl text-text leading-none">
           {name.split("").map((char, i) => (
             <span
               key={i}
